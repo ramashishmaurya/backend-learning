@@ -32,3 +32,8 @@ dependencies = [
     "synapsekit[groq,semantic]>=2.0.1",
     "uvicorn",
 ]
+
+[tool.uv.workspace]
+members = [
+    "backend",
+]

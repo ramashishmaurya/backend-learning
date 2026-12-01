@@ -260,10 +260,19 @@ def merge(left, right):
 
 
 arr = [38, 12, 27, 43, 9, 31, 18, 25]
-
+  
 print("Original Array:", arr)
 
 sorted_arr = merge_sort(arr)
 
 print("Sorted Array:", sorted_arr)
+
+
+# as as make sens eahow i can do as planned righ oakyaed 
+
+# here whati can do as 
+
+# sjsu using the dind on the logic of the current data as alreadt exisyed bhai this id how 
+
+# ! this is important to understand the relationship of databasese okay 
 

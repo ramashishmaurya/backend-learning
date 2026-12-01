@@ -1,3 +1,35 @@
 {
-    "python.terminal.useEnvFile": true
+    "python.terminal.useEnvFile": true,
+    "workbench.colorCustomizations": {
+        "activityBar.activeBackground": "#d8e9e1",
+        "activityBar.activeBorder": "#15202b",
+        "activityBar.background": "#d8e9e1",
+        "activityBar.foreground": "#15202b",
+        "activityBar.inactiveForeground": "#15202b99",
+        "activityBarBadge.background": "#b199c6",
+        "activityBarBadge.foreground": "#15202b",
+        "activityBarTop.activeBackground": "#d8e9e1",
+        "activityBarTop.activeBorder": "#15202b",
+        "activityBarTop.background": "#d8e9e1",
+        "activityBarTop.foreground": "#15202b",
+        "activityBarTop.inactiveForeground": "#15202b99",
+        "commandCenter.border": "#15202b99",
+        "commandCenter.foreground": "#15202b",
+        "sash.hoverBorder": "#d8e9e1",
+        "statusBar.background": "#b7d7c8",
+        "statusBar.debuggingBackground": "#b7d7c8",
+        "statusBar.debuggingForeground": "#15202b",
+        "statusBar.foreground": "#15202b",
+        "statusBar.inactiveBackground": "#b7d7c8",
+        "statusBarItem.hoverBackground": "#96c5af",
+        "statusBarItem.remoteBackground": "#a184bb",
+        "statusBarItem.remoteForeground": "#15202b",
+        "titleBar.activeBackground": "#b7d7c8",
+        "titleBar.activeForeground": "#15202b",
+        "titleBar.inactiveBackground": "#b7d7c899",
+        "titleBar.inactiveForeground": "#15202b99"
+    },
+    "peacock.color": "#B7D7C8"
 }
+
+
