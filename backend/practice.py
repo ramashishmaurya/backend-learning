@@ -267,12 +267,3 @@ sorted_arr = merge_sort(arr)
 
 print("Sorted Array:", sorted_arr)
 
-
-# as as make sens eahow i can do as planned righ oakyaed 
-
-# here whati can do as 
-
-# sjsu using the dind on the logic of the current data as alreadt exisyed bhai this id how 
-
-# ! this is important to understand the relationship of databasese okay 
-

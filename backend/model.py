@@ -23,10 +23,10 @@ class Pastdata(Base) :
         String(100)
     )
 
-class abc(Base):
+# class abc(Base):
 
-    # __tablename__ = 'userformedfata' 
-    #! this is will worked like need to create the alembic migration so that we need to worked right hence what i can dia s right hence right okay 
+#     # __tablename__ = 'userformedfata' 
+#     #! this is will worked like need to create the alembic migration so that we need to worked right hence what i can dia s right hence right okay 
 
-
+from dataclasses import dataclass
 
