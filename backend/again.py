@@ -98,8 +98,4 @@
 
 
 
-listdata = []
-listdata[1] = 100
-
-print(listdata)
-
+#  we will starte somethings else proved okat henc righ oaky 
