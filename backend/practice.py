@@ -161,51 +161,51 @@
 
 
 # this is check the second number check max number anc checks two condition each steps okay 
-# number = [1 , 3 , 5 , 6 , 7 ]
+number = [1 , 3 , 5 , 6 , 7 ]
 
-# def secondhighest(number) :
+def secondhighest(number) :
 
-#     max_number = max(number)
-#     second_number = 0 
+    max_number = max(number)
+    second_number = 0 
 
-#     for i in number :
+    for i in number :
 
-#         if max_number > i and   i > second_number :
+        if max_number > i and   i > second_number :
 
-#             second_number = i 
+            second_number = i 
 
-#     return second_number
+    return second_number
 
-# print(secondhighest(number))
-
-
-# listname = [1 , 9 , 10 , 5, 6 , 7]
-
-# def bubblesort(listname) :
-
-#     for i in range(len(listname)) :
-
-#         for j in range(len(listname)-i - 1) :
-
-#             if listname[j] > listname[j+1] :
-
-#                 listname[j] , listname[j+1] = nlistname[j+1] , listname[j]
-#     return listname
-
-# print(bubblesort(listname))  
+print(secondhighest(number))
 
 
-# arr = [5, 3, 8, 1, 2]
+listname = [1 , 9 , 10 , 5, 6 , 7]
 
-# for i in range(1, len(arr)):
-#     key = arr[i]
-#     j = i - 1
+def bubblesort(listname) :
 
-#     while j >= 0 and arr[j] > key:
-#         arr[j + 1] = arr[j]
-#         j = j - 1
+    for i in range(len(listname)) :
 
-#     arr[j + 1] = key
+        for j in range(len(listname)-i - 1) :
+
+            if listname[j] > listname[j+1] :
+
+                listname[j] , listname[j+1] = nlistname[j+1] , listname[j]
+    return listname
+
+print(bubblesort(listname))  
+
+
+arr = [5, 3, 8, 1, 2]
+
+for i in range(1, len(arr)):
+    key = arr[i]
+    j = i - 1
+
+    while j >= 0 and arr[j] > key:
+        arr[j + 1] = arr[j]
+        j = j - 1
+
+    arr[j + 1] = key
 
 # print("Sorted array:", arr)
 
@@ -252,7 +252,7 @@ def merge(left, right):
             result.append(right[j])
             j += 1
 
-    # Add remaining elements
+    # Add remaining elementst
     result.extend(left[i:])
     result.extend(right[j:])
 
@@ -266,4 +266,5 @@ print("Original Array:", arr)
 sorted_arr = merge_sort(arr)
 
 print("Sorted Array:", sorted_arr)
+
 
