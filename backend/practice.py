@@ -189,7 +189,7 @@ def bubblesort(listname) :
 
             if listname[j] > listname[j+1] :
 
-                listname[j] , listname[j+1] = nlistname[j+1] , listname[j]
+                listname[j] , listname[j+1] = listname[j+1] , listname[j]
     return listname
 
 print(bubblesort(listname))  
@@ -266,5 +266,6 @@ print("Original Array:", arr)
 sorted_arr = merge_sort(arr)
 
 print("Sorted Array:", sorted_arr)
+
 
 
