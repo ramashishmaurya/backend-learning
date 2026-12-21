@@ -76,6 +76,3 @@ from enum import Enum
 
 import asyncio
 
-async def  function_getapi(varuibake) :
-
-    getdata = await call_api(url)

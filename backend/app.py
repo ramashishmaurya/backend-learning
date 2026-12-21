@@ -176,7 +176,6 @@ async def get_top_10_products(db: AsyncSession = Depends(get_db)):
     query = select(ProductModel).order_by(ProductModel.price.desc()).limit(10)
     result = await db.execute(query)
     return result.scalars().all()
-
   
 @app.get("/db/products", response_model=List[ProductResponse], tags=["Products (PostgreSQL)"])
 async def get_products(
