@@ -3,7 +3,7 @@ from sqlalchemy import Column , String , Integer
 
 from database import Base
 
-class USer(Base):
+class User(Base):
 
     __tablename__ = 'users'
 
@@ -12,5 +12,6 @@ class USer(Base):
     email = Column(String(100)  , unique=True)
 
 
-    
+
+
 
