@@ -12,6 +12,3 @@ class User(Base):
     email = Column(String(100)  , unique=True)
 
 
-
-
-

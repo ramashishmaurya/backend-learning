@@ -13,6 +13,13 @@ from contextlib import asynccontextmanager
 from fastapi.middleware.cors import CORSMiddleware 
 
 
+from config import settings
+
+#  above getting the '.env ' information from the valuable file okay 
+
+
+
+
 # Create database tables
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -39,7 +46,6 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 
 @app.get("/")
@@ -112,7 +118,7 @@ async def userinformationbyid(
 
 @app.put('/users/{user_id}' , response_model=UserResponse)
 async def updateinformation(
-    user_id : int  , 
+    user_id : int , 
     user : UserCreate , 
     db: AsyncSession = Depends(get_db)
 ) :
@@ -138,6 +144,10 @@ async def updateinformation(
     return datauser
 
 
+import secrets
+
+printkeys = secrets.token_urlsafe(32)
 
 
+#  mcp structure will be ready 
 
