@@ -94,6 +94,49 @@ async def getdatafromdatabase() -> list[dict]:
 
 from fastmcp.dependencies import Depends as MCPDepends
 
+from pydantic import BaseModel , Field , model_validator
 
+
+class Users(BaseModel) :
+    password : str
+
+    confirm_password :str
+
+    name  : str = Field(max_length=50 , min_length=10) 
+
+    @model_validator(mode='after')
+    def check_password(self) :
+
+        if self.password != self.confirm_password :
+
+            raise ValueError('password is invalid')
+
+        return self
+
+class Validateduser(BaseModel) :
+
+    username : str 
+    start_date : int 
+    end_date : int 
+
+    @model_validator(mode='after')
+    def validator(self) :
+
+        if self.start_date >= self.end_date :
+            raise ValueError(
+                'this is not possible that start date will be greater than end date okay '
+
+            )
+        return self
+
+
+Events = Validateduser(
+    username='ashiash'  , 
+    start_date=7, 
+    end_date=5 
+
+)
+
+# ------------------->>>>>>>>>>>>>>>>>>>>>>>>>>>>>------------models validators implimented above code ------------->>>>>>>>>>>.
 
 
