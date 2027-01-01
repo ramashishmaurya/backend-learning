@@ -18,6 +18,10 @@ alembic.env
 # Local config
 alembic.ini
 
+
+./node_modules 
+
+
 __pycache__/
 *.pyc
 

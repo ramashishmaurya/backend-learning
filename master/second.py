@@ -72,3 +72,11 @@ async def main():
 asyncio.run(main())
 
 
+
+#  function for get_information from the user_data main courses_ as followed right 
+
+
+def function_getinformation( name : str , age : int) : 
+    return 'this is main function get response from users okay hence  right as always better okay '
+
+

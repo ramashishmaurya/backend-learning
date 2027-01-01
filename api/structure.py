@@ -139,4 +139,21 @@ Events = Validateduser(
 
 # ------------------->>>>>>>>>>>>>>>>>>>>>>>>>>>>>------------models validators implimented above code ------------->>>>>>>>>>>.
 
+# @model_validator(mode='after' , 'before ') 
+
+
+
+def get_userinformation() :
+
+    return {
+        'name' : 'ashish maurya' , 
+        'classs' : 'third year collage of engineering'
+    }
+
+# . there we are using this as the dependecies as  injecttion okay using the depends okay 
+@app.get('/profile')
+def profileinformation( userdeatil : dict = Depends(get_userinformation)) :
+    
+    return userdeatil
+
 

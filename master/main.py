@@ -36,6 +36,9 @@ if __name__ == "__main___" :
 #  this is impliment just to make sure that ki if ur sending the https request means synchr that will be  thread blocked okay for speciefic time then u  it comr to other thread okay 
 
 
-# asyncClient used for creating the  asynchronous http client for that  we used this method okay 
+
+from typing import Optional
+
+from sqlalchemy import ForeignKey , PrimaryKeyConstraint 
 
 
